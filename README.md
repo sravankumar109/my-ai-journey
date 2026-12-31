@@ -6,8 +6,6 @@ My journey of learning Artificial Intelligence
 
 ## Day 1 – AI Basics and Setup
 
-Date: 28 December 2026
-
 ### What I Learned
 
 1. Artificial Intelligence (AI): Making machines do tasks that usually need human thinking.
@@ -102,8 +100,6 @@ Day 2 Completed! 🚀
 
 ## Day 3 – Ollama (Local AI)
 
-**Date:** 30 December 2026
-
 ### What I Learned
 
 * **Ollama** – A free app that runs AI models on my own computer.
@@ -150,3 +146,26 @@ Result: The answers changed each time.
 * Git and GitHub
 
 **Day 3 Completed! 🚀**
+
+## Day 4 – Tokens, Context Window and Settings
+
+### What I Learned
+
+* **Token** – A small piece of text that the model reads.
+* **Context Window** – How much text the model can keep in view at once.
+* **Temperature** – Controls how varied the answers are.
+* **Max Tokens (num_predict)** – Limits the length of the answer.
+
+### Practicals
+
+**1. Max Tokens Test (qwen2.5:1.5b)**
+
+I set `num_predict` to 20 and asked it to explain photosynthesis.
+
+Result: The answer stopped in the middle of a sentence.
+
+**2. Memory Test (qwen2.5:1.5b)**
+
+Result: The model knew my name before `/clear` and did not know it after `/clear`.
+
+**Day 4 Completed! 🚀**
