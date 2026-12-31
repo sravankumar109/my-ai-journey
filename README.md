@@ -99,3 +99,54 @@ Result: Payment (99.65%)
 - Git and GitHub
 
 Day 2 Completed! 🚀
+
+## Day 3 – Ollama (Local AI)
+
+**Date:** 30 December 2026
+
+### What I Learned
+
+* **Ollama** – A free app that runs AI models on my own computer.
+* **Local AI** – The model runs on my laptop.
+* **Cloud AI** – The model runs on a company's server.
+* **RAM** – The memory that holds the model while it is running.
+* **Quantisation** – Making a model smaller by storing its numbers with less detail.
+* **Temperature** – A setting that controls how varied the answers are.
+* **Non-determinism** – The same question can give different answers.
+
+### Practicals
+
+**1. Download Models**
+
+```
+ollama pull llama3.2:1b
+ollama pull qwen2.5:1.5b
+ollama list
+```
+
+**2. Compare Two Models**
+
+Question: What is 17 x 24?
+
+| Check | llama3.2:1b | qwen2.5:1.5b |
+|---|---|---|
+| Answer | 408 (correct) | 408 (correct) |
+| Style | One line | Step by step |
+| Eval rate | 24.86 tokens/s | 22.64 tokens/s |
+| Total time | 4.1 s | 10.0 s |
+
+**3. Randomness Test**
+
+Question: Suggest me a tea shop name (asked to llama3.2:1b several times in one chat).
+
+Result: The answers changed each time.
+
+### Tools Used
+
+* Ollama
+* llama3.2:1b
+* qwen2.5:1.5b
+* PowerShell
+* Git and GitHub
+
+**Day 3 Completed! 🚀**
